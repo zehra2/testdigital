@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, Download } from 'lucide-react';
 import { BLOG_ARTICLES, type BlogArticleMeta } from '../data/blogArticles';
+import { CASE_STUDIES_DATA } from '../data/caseStudiesData';
 import { usePageSeo } from '../hooks/usePageSeo';
 
 interface BlogRouteProps {
@@ -126,6 +127,7 @@ export function BlogArticlePage({
   };
 
   const otherArticles = BLOG_ARTICLES.filter((item) => item.slug !== article.slug);
+  const matchedCaseStudy = CASE_STUDIES_DATA.find((cs) => cs.slug === article.slug);
 
   return (
     <article className="bg-white py-14 lg:py-20">
@@ -775,6 +777,92 @@ export function BlogArticlePage({
                     className="inline-flex min-h-[42px] items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-cobalt)] px-5 py-2 text-[14px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)]"
                   >
                     Open Free Resource Vault
+                  </a>
+                </div>
+              </div>
+            </>
+          )}
+
+          {matchedCaseStudy && (
+            <>
+              <div className="overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-hairline)] bg-[#05092b] shadow-md">
+                <img
+                  src={matchedCaseStudy.image}
+                  alt={`${matchedCaseStudy.title} — 5Digital Case Study`}
+                  className="w-full object-cover"
+                />
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {matchedCaseStudy.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full bg-[var(--color-brand-subtle)] px-3 py-1 font-mono text-[12px] font-semibold text-[var(--color-brand-navy)]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <h2 className="pt-2 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                The Challenge
+              </h2>
+              <p>{matchedCaseStudy.challenge}</p>
+
+              <h2 className="pt-2 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                The 5Digital Strategy
+              </h2>
+              <ul className="space-y-2.5">
+                {matchedCaseStudy.strategy.map((step) => (
+                  <li key={step} className="flex items-start gap-2.5">
+                    <CheckCircle2
+                      className="mt-1 h-4 w-4 shrink-0 text-[var(--color-brand-cobalt)]"
+                      aria-hidden="true"
+                    />
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <h2 className="pt-2 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                Measurable Results
+              </h2>
+              <ul className="list-disc space-y-2 pl-5 font-medium text-[var(--color-brand-navy)]">
+                {matchedCaseStudy.results.map((res) => (
+                  <li key={res}>{res}</li>
+                ))}
+              </ul>
+
+              <div className="mt-8 rounded-[var(--radius-lg)] border border-[var(--color-brand-cobalt)]/30 bg-[var(--color-brand-subtle)]/50 p-6">
+                <p className="font-[var(--font-display)] text-[17px] font-bold text-[var(--color-brand-navy)]">
+                  Want Similar Results in the Next 90 Days?
+                </p>
+                <p className="mt-1.5 text-[14.5px] text-[var(--color-ink-secondary)]">
+                  Read our full{' '}
+                  <a
+                    href="/sales-letter/"
+                    onClick={(e) => handleLink(e, '/sales-letter/')}
+                    className="font-semibold text-[var(--color-brand-cobalt)] underline underline-offset-2"
+                  >
+                    90-Day Growth Sales Letter
+                  </a>{' '}
+                  or download the complete 33-page Sales Letter PDF with all 9 case studies.
+                </p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <button
+                    type="button"
+                    onClick={onScrollToAudit}
+                    className="inline-flex min-h-[42px] items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-cobalt)] px-5 py-2 text-[14px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)] cursor-pointer"
+                  >
+                    Claim Free Strategy Session
+                  </button>
+                  <a
+                    href="/downloads/5digital-sales-letter.pdf"
+                    download="5Digital-Sales-Letter.pdf"
+                    className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-white px-4 py-2 text-[13.5px] font-semibold text-[var(--color-brand-navy)] hover:border-[var(--color-brand-cobalt)]"
+                  >
+                    <Download className="h-4 w-4" aria-hidden="true" />
+                    <span>Download Sales Letter PDF</span>
                   </a>
                 </div>
               </div>

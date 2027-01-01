@@ -1,3 +1,5 @@
+import { CASE_STUDIES_DATA } from './caseStudiesData';
+
 export interface BlogArticleMeta {
   slug: string;
   href: string;
@@ -117,4 +119,19 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     relatedServiceLabel: 'Explore All 62+ Free PDFs',
     relatedServiceHref: '/resources/',
   },
+  ...CASE_STUDIES_DATA.map((cs) => ({
+    slug: cs.slug,
+    href: cs.blogHref,
+    category: `Case Study ${cs.index}`,
+    readTime: '3 min read',
+    publishedDate: 'January 2027',
+    publishedIso: '2027-01-02',
+    targetKeyword: cs.targetKeyword,
+    metaTitle: cs.metaTitle,
+    metaDescription: cs.metaDescription,
+    h1: cs.title,
+    excerpt: cs.shortSummary,
+    relatedServiceLabel: 'Read Full 90-Day Sales Letter',
+    relatedServiceHref: '/sales-letter/',
+  })),
 ];

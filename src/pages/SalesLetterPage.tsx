@@ -6,6 +6,7 @@ import {
   Sparkles,
   Star,
 } from 'lucide-react';
+import { CASE_STUDIES_DATA } from '../data/caseStudiesData';
 import { usePageSeo } from '../hooks/usePageSeo';
 
 interface SalesLetterPageProps {
@@ -18,72 +19,6 @@ const HERO_METRICS = [
   { value: '$40K+', label: 'Client Revenue Case Study' },
   { value: '86K+', label: 'Campaign Clicks Driven' },
   { value: '90-Day', label: 'Results Guarantee' },
-];
-
-const CASE_STUDIES = [
-  {
-    index: '01',
-    title: '$40,000+ In New Revenue — How MindEngage Scaled With SEO + Ads',
-    summary:
-      'As an affordable online mental health platform, MindEngage.com achieved a dramatic surge in keyword visibility, search rankings, and qualified patient bookings.',
-    tags: ['$40K+ Revenue', 'Keyword Visibility Surge', 'SEO + Ads'],
-  },
-  {
-    index: '02',
-    title: '462.2K Impressions & 11.5K Clicks In Just 3 Months',
-    summary:
-      'Combined organic search dominance with precision paid campaigns to build a compounding acquisition engine.',
-    tags: ['462.2K Impressions', '11.5K Clicks', '3 Months'],
-  },
-  {
-    index: '03',
-    title: "From $10K Wasted to $50K/Year — Dr. Lisa's LMS Transformation",
-    summary:
-      'Replaced unreliable $10K/6-month dev churn with a custom Moodle LMS that scaled course sales to $50K/year in 12 months.',
-    tags: ['Custom LMS Built', '$50K/Year Revenue', '12 Months'],
-  },
-  {
-    index: '04',
-    title: 'Page 1 for 14 Keywords in Just 15 Days',
-    summary:
-      'Combined On-Page SEO, KGR keyword targeting, and Google Business Profile optimization to drive 1.6K impressions in month one.',
-    tags: ['14 Keywords Page 1', '15 Days', '1.6K Impressions'],
-  },
-  {
-    index: '05',
-    title: 'Music Brand Doubled Clients in 60 Days',
-    summary:
-      'Moved a growing music brand from Page 6 obscurity to 2x client growth in 60 days via a complete website redesign, SEO, and rebrand.',
-    tags: ['2x Client Growth', '60 Days', 'Full Overhaul'],
-  },
-  {
-    index: '06',
-    title: 'Custom CRM Automation Streamlines Operations',
-    summary:
-      'Built a custom CRM that eliminated manual client tracking, saving hours of admin work every week while keeping pipelines organized.',
-    tags: ['Full Automation', 'Zero Manual Drag', 'Custom CRM'],
-  },
-  {
-    index: '07',
-    title: '30-Year L.A. Institution — Brand & Meta Ad Campaigns',
-    summary:
-      'Delivered full branding and high-engagement Meta ad campaigns for a 30-year Pakistani-Indian cuisine specialist.',
-    tags: ['Brand Awareness', 'Meta Ads', '30-Year Legacy'],
-  },
-  {
-    index: '08',
-    title: '1.5M Impressions, 600K Reach, 86K+ Clicks — Pure Domination',
-    summary:
-      '5 campaigns generating 1.5M impressions, 600K people reached, and 86K+ clicks for a UNIDO-recognized renewable energy innovator.',
-    tags: ['1.5M Impressions', '600K Reach', '86K+ Clicks'],
-  },
-  {
-    index: '09',
-    title: '2,100+ Leads & PKR 430K+ Revenue on Just $318 Ad Spend',
-    summary:
-      'Drove 2,100+ leads, 164K+ reach, and 7,700+ clicks for Oraati across 4 lean campaigns on a $318 ad budget.',
-    tags: ['2,100+ Leads', '$318 Ad Spend', 'PKR 430K+ Revenue'],
-  },
 ];
 
 const PAIN_POINTS = [
@@ -253,12 +188,12 @@ export function SalesLetterPage({ onNavigate, onScrollToAudit }: SalesLetterPage
                 </a>
 
                 <a
-                  href="/downloads/5digital-creative-brief-presentation.pdf"
-                  download="5Digital-Creative-Brief-Presentation.pdf"
+                  href="/downloads/5digital-sales-letter.pdf"
+                  download="5Digital-Sales-Letter.pdf"
                   className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[var(--radius-md)] border border-white/15 bg-white/5 px-4 py-3 text-[13.5px] font-medium text-[#93c5fd] transition-colors hover:border-[#60a5fa] hover:text-white"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
-                  <span>Creative Brief PDF</span>
+                  <span>Full Sales Letter PDF</span>
                 </a>
               </div>
 
@@ -303,33 +238,73 @@ export function SalesLetterPage({ onNavigate, onScrollToAudit }: SalesLetterPage
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {CASE_STUDIES.map((cs) => (
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {CASE_STUDIES_DATA.map((cs) => (
               <article
                 key={cs.index}
-                className="flex flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-border-hairline)] bg-white p-6 shadow-[var(--shadow-card)]"
+                className="flex flex-col justify-between overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-hairline)] bg-white shadow-[var(--shadow-card)] transition-colors hover:border-[var(--color-brand-cobalt)]"
               >
                 <div>
-                  <span className="font-mono text-[12px] font-semibold text-[var(--color-brand-cobalt)]">
-                    CASE STUDY {cs.index}
-                  </span>
-                  <h3 className="mt-2.5 font-[var(--font-display)] text-[18px] font-bold leading-[1.3] text-[var(--color-brand-navy)]">
-                    {cs.title}
-                  </h3>
-                  <p className="mt-2.5 text-[14px] leading-[1.6] text-[var(--color-ink-secondary)]">
-                    {cs.summary}
-                  </p>
+                  <a
+                    href={cs.blogHref}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigate(cs.blogHref);
+                    }}
+                    className="block aspect-[16/10] w-full overflow-hidden border-b border-[var(--color-border-hairline)] bg-[#05092b]"
+                  >
+                    <img
+                      src={cs.image}
+                      alt={`${cs.title} — Case Study ${cs.index}`}
+                      className="h-full w-full object-cover object-top"
+                      loading="lazy"
+                    />
+                  </a>
+
+                  <div className="p-6">
+                    <span className="font-mono text-[12px] font-semibold text-[var(--color-brand-cobalt)]">
+                      CASE STUDY {cs.index}
+                    </span>
+                    <h3 className="mt-2 font-[var(--font-display)] text-[18px] font-bold leading-[1.3] text-[var(--color-brand-navy)]">
+                      <a
+                        href={cs.blogHref}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onNavigate(cs.blogHref);
+                        }}
+                        className="hover:text-[var(--color-brand-cobalt)]"
+                      >
+                        {cs.title}
+                      </a>
+                    </h3>
+                    <p className="mt-2.5 text-[14px] leading-[1.6] text-[var(--color-ink-secondary)]">
+                      {cs.shortSummary}
+                    </p>
+                  </div>
                 </div>
 
-                <div className="mt-5 flex flex-wrap gap-2 border-t border-[var(--color-border-hairline)] pt-4">
-                  {cs.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full bg-[var(--color-brand-subtle)] px-2.5 py-1 font-mono text-[11px] font-medium text-[var(--color-brand-navy)]"
-                    >
-                      {tag}
-                    </span>
-                  ))}
+                <div className="border-t border-[var(--color-border-hairline)] bg-[var(--color-canvas)]/60 px-6 py-4">
+                  <div className="flex flex-wrap gap-1.5">
+                    {cs.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full bg-[var(--color-brand-subtle)] px-2.5 py-0.5 font-mono text-[11px] font-medium text-[var(--color-brand-navy)]"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <a
+                    href={cs.blogHref}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigate(cs.blogHref);
+                    }}
+                    className="mt-3 inline-flex items-center gap-1.5 font-[var(--font-display)] text-[13.5px] font-semibold text-[var(--color-brand-cobalt)] hover:text-[var(--color-brand-hover)]"
+                  >
+                    <span>Read full case study</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
                 </div>
               </article>
             ))}
