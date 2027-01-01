@@ -2,68 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://5digital.net/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://5digital.net/sales-letter/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/resources/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://5digital.net/web-development/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://5digital.net/ai-automation/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://5digital.net/saas-mvp-development/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://5digital.net/seo-services/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://5digital.net/digital-marketing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://5digital.net/ugc-video-ads/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://5digital.net/ireland/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://5digital.net/netherlands/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://5digital.net/estonia/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://5digital.net/pricing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://5digital.net/process/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://5digital.net/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://5digital.net/blog/how-much-does-small-business-website-cost/</loc>
@@ -79,5 +89,65 @@
     <loc>https://5digital.net/blog/how-much-does-saas-mvp-development-cost/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/90-plus-powerful-hashtag-sets-instagram-growth/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/how-to-get-100-followers-a-day-on-instagram/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/free-ai-prompts-copywriting-ecommerce-n8n/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-mindengage-40k-revenue-seo-ads/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-462k-impressions-11k-clicks-seo-ads/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-dr-lisa-moodle-lms-50k-year/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-14-keywords-page-1-in-15-days/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-music-brand-doubled-clients-60-days/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-custom-crm-automation-workflow/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-30-year-la-restaurant-branding-meta-ads/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-1-5m-impressions-86k-clicks-renewable-energy/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://5digital.net/blog/case-study-oraati-2100-leads-on-318-ad-spend/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
