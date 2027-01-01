@@ -1,6 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/$USER/public_html/
-    - /bin/cp -R dist/* $DEPLOYPATH
+    - export DEPLOYPATH=/home/$USER/5digital.net/
+    - /bin/cp -Rf dist/* $DEPLOYPATH
     - /bin/cp -f dist/.htaccess $DEPLOYPATH
