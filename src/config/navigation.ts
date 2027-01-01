@@ -241,6 +241,7 @@ export const TOP_NAV_LINKS = [
   { label: 'Process & Trust', href: '/process/' },
   { label: 'Free Resources', href: '/resources/' },
   { label: 'Blog', href: '/blog/' },
+  { label: 'Sales Letter', href: '/sales-letter/' },
 ] as const;
 
 export function normalizePath(pathname: string): string {

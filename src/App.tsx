@@ -14,6 +14,7 @@ import { EstoniaMarketPage } from './pages/EstoniaMarketPage';
 import { PricingPage } from './pages/PricingPage';
 import { ProcessPage } from './pages/ProcessPage';
 import { ResourcesPage } from './pages/ResourcesPage';
+import { SalesLetterPage } from './pages/SalesLetterPage';
 import { BlogArticlePage, BlogIndexPage } from './pages/BlogPages';
 import { BLOG_ARTICLES } from './data/blogArticles';
 import { normalizePath } from './config/navigation';
@@ -156,6 +157,15 @@ export default function App() {
     if (currentPath === '/resources/') {
       return (
         <ResourcesPage
+          onNavigate={navigate}
+          onScrollToAudit={scrollToAudit}
+        />
+      );
+    }
+
+    if (currentPath === '/sales-letter/') {
+      return (
+        <SalesLetterPage
           onNavigate={navigate}
           onScrollToAudit={scrollToAudit}
         />
