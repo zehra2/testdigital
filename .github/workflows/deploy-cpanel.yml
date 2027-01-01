@@ -1,13 +1,14 @@
-name: Deploy 5Digital Website to cPanel
+name: Build & Deploy 5Digital Website
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 jobs:
   build-and-deploy:
-    name: Build & Auto-Deploy to cPanel
+    name: Build & Verify Production Bundle
     runs-on: ubuntu-latest
 
     steps:
@@ -23,10 +24,11 @@ jobs:
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
 
-      - name: Build production bundle
-        run: npm run build
+      - name: TypeScript check & Build
+        run: npm run lint && npm run build
 
-      - name: Deploy dist/ to cPanel via FTP
+      - name: Deploy dist/ to cPanel via FTP (optional, requires open passive ports)
+        if: vars.ENABLE_FTP_DEPLOY == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
