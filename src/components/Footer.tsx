@@ -125,6 +125,19 @@ export function Footer({ currentPath, onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
+                  href={TOP_NAV_LINKS[2].href}
+                  onClick={(e) => handleLinkClick(e, TOP_NAV_LINKS[2].href)}
+                  className={`inline-block transition-colors duration-150 ${
+                    normalizedCurrent === '/resources/'
+                      ? 'font-medium text-[var(--color-brand-cobalt)]'
+                      : 'text-[var(--color-ink-secondary)] hover:text-[var(--color-brand-navy)]'
+                  }`}
+                >
+                  {TOP_NAV_LINKS[2].label}
+                </a>
+              </li>
+              <li>
+                <a
                   href="/blog/"
                   onClick={(e) => handleLinkClick(e, '/blog/')}
                   className={`inline-block transition-colors duration-150 ${

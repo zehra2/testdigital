@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
-import { MARKETS, SERVICES, normalizePath } from '../config/navigation';
+import { MARKETS, SERVICES, TOP_NAV_LINKS, normalizePath } from '../config/navigation';
 import { BrandLogo } from './BrandLogo';
 
 interface HeaderProps {
@@ -283,31 +283,24 @@ export function Header({ currentPath, onNavigate, onScrollToAudit }: HeaderProps
               </AnimatePresence>
             </div>
 
-            {/* Pricing */}
-            <a
-              href="/pricing/"
-              onClick={(e) => handleLinkClick(e, '/pricing/')}
-              className={`relative py-2 text-[14px] font-medium transition-colors duration-150 whitespace-nowrap shrink-0 ${
-                normalizedCurrent === '/pricing/'
-                  ? 'text-[var(--color-brand-cobalt)] after:absolute after:inset-x-0 after:-bottom-[1px] after:h-[2px] after:bg-[var(--color-brand-cobalt)]'
-                  : 'text-[var(--color-ink-secondary)] hover:text-[var(--color-brand-navy)]'
-              }`}
-            >
-              Pricing
-            </a>
-
-            {/* Process & Trust */}
-            <a
-              href="/process/"
-              onClick={(e) => handleLinkClick(e, '/process/')}
-              className={`relative py-2 text-[14px] font-medium transition-colors duration-150 whitespace-nowrap shrink-0 ${
-                normalizedCurrent === '/process/'
-                  ? 'text-[var(--color-brand-cobalt)] after:absolute after:inset-x-0 after:-bottom-[1px] after:h-[2px] after:bg-[var(--color-brand-cobalt)]'
-                  : 'text-[var(--color-ink-secondary)] hover:text-[var(--color-brand-navy)]'
-              }`}
-            >
-              Process &amp; Trust
-            </a>
+            {/* Top Nav Links (Pricing, Process & Trust, Free Resources) */}
+            {TOP_NAV_LINKS.map((link) => {
+              const isActive = normalizedCurrent === normalizePath(link.href);
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  onClick={(e) => handleLinkClick(e, link.href)}
+                  className={`relative py-2 text-[14px] font-medium transition-colors duration-150 whitespace-nowrap shrink-0 ${
+                    isActive
+                      ? 'text-[var(--color-brand-cobalt)] after:absolute after:inset-x-0 after:-bottom-[1px] after:h-[2px] after:bg-[var(--color-brand-cobalt)]'
+                      : 'text-[var(--color-ink-secondary)] hover:text-[var(--color-brand-navy)]'
+                  }`}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </nav>
 
           {/* Zone 3: Single Primary Action CTA + Mobile Drawer Trigger */}
@@ -472,28 +465,23 @@ export function Header({ currentPath, onNavigate, onScrollToAudit }: HeaderProps
 
                 {/* Direct Links */}
                 <div className="flex flex-col border-b border-[var(--color-border-hairline)] py-2">
-                  <a
-                    href="/pricing/"
-                    onClick={(e) => handleLinkClick(e, '/pricing/')}
-                    className={`flex min-h-[44px] items-center font-[var(--font-display)] text-[15px] font-semibold transition-colors ${
-                      normalizedCurrent === '/pricing/'
-                        ? 'text-[var(--color-brand-cobalt)]'
-                        : 'text-[var(--color-brand-navy)]'
-                    }`}
-                  >
-                    Pricing
-                  </a>
-                  <a
-                    href="/process/"
-                    onClick={(e) => handleLinkClick(e, '/process/')}
-                    className={`flex min-h-[44px] items-center font-[var(--font-display)] text-[15px] font-semibold transition-colors ${
-                      normalizedCurrent === '/process/'
-                        ? 'text-[var(--color-brand-cobalt)]'
-                        : 'text-[var(--color-brand-navy)]'
-                    }`}
-                  >
-                    Process &amp; Trust
-                  </a>
+                  {TOP_NAV_LINKS.map((link) => {
+                    const isActive = normalizedCurrent === normalizePath(link.href);
+                    return (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        onClick={(e) => handleLinkClick(e, link.href)}
+                        className={`flex min-h-[44px] items-center font-[var(--font-display)] text-[15px] font-semibold transition-colors ${
+                          isActive
+                            ? 'text-[var(--color-brand-cobalt)]'
+                            : 'text-[var(--color-brand-navy)]'
+                        }`}
+                      >
+                        {link.label}
+                      </a>
+                    );
+                  })}
                 </div>
               </div>
 

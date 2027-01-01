@@ -1,6 +1,8 @@
 import { Suspense, lazy, useEffect, useRef, useState } from 'react';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, Download } from 'lucide-react';
+import { ProofGridSection } from '../components/ProofGridSection';
 import { TechStackBar } from '../components/TechStackBar';
+import { FREE_RESOURCES } from '../data/resourcesCatalog';
 import { usePageSeo } from '../hooks/usePageSeo';
 
 const HeroMonolithScene = lazy(() =>
@@ -229,15 +231,28 @@ export function HomePage({ onNavigate, onScrollToAudit }: HomePageProps) {
           }}
         />
 
+        {/* Subtle architectural dot-grid inspired by 21st.dev (n8n.io/01-section) */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-25"
+          style={{
+            backgroundImage:
+              'radial-gradient(rgba(147, 197, 253, 0.35) 1px, transparent 1px)',
+            backgroundSize: '24px 24px',
+          }}
+        />
+
         {/* Semantic DOM Foreground (pointer-events-none wrapper lets users drag the 3D monolith on the right) */}
         <div className="pointer-events-none relative z-10 container-shell flex min-h-[calc(100vh-72px)] flex-col justify-between py-12 lg:py-16">
           <div className="my-auto max-w-[650px] pt-4 pb-8 lg:pt-8 lg:pb-10">
-            <p className="pointer-events-auto inline-block font-mono text-[13px] font-medium text-[#60a5fa] tabular-nums">
-              Accepting New Sprints <span aria-hidden="true">•</span> Typical Delivery: 4
-              to 12 Days
+            <p className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-[#2d3d85] bg-[#0a1347]/80 px-3.5 py-1.5 font-mono text-[12.5px] font-medium text-[#93c5fd] tabular-nums backdrop-blur-sm">
+              <span className="h-2 w-2 rounded-full bg-[#34d399]" aria-hidden="true" />
+              <span>Accepting New Sprints</span>
+              <span aria-hidden="true">·</span>
+              <span>4–12 Day Delivery</span>
             </p>
 
-            <h1 className="pointer-events-auto mt-4 font-[var(--font-display)] text-[clamp(2.25rem,4.1vw,3.65rem)] font-bold leading-[1.07] tracking-[-0.03em] text-white">
+            <h1 className="pointer-events-auto mt-5 font-[var(--font-display)] text-[clamp(2.25rem,4.1vw,3.65rem)] font-bold leading-[1.07] tracking-[-0.03em] text-white">
               Digital Solutions Engineered for Growth. Delivered Without the Agency
               Overhead.
             </h1>
@@ -248,13 +263,14 @@ export function HomePage({ onNavigate, onScrollToAudit }: HomePageProps) {
               with fixed scopes and guaranteed turnarounds.
             </p>
 
-            <div className="pointer-events-auto mt-8 flex flex-wrap items-center gap-4">
+            <div className="pointer-events-auto mt-7 flex flex-wrap items-center gap-4">
               <a
                 href="/pricing/"
                 onClick={(e) => handleLink(e, '/pricing/')}
-                className="inline-flex min-h-[48px] items-center justify-center rounded-[var(--radius-md)] bg-[#2563eb] px-6 py-3 text-[14.5px] font-semibold text-white transition-colors duration-150 hover:bg-[#1d4ed8] whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[var(--radius-md)] bg-[#2563eb] px-6 py-3 text-[14.5px] font-semibold text-white transition-colors duration-150 hover:bg-[#1d4ed8] whitespace-nowrap shrink-0"
               >
-                Explore Fixed Packages
+                <span>Explore Fixed Packages</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
 
               <a
@@ -268,6 +284,27 @@ export function HomePage({ onNavigate, onScrollToAudit }: HomePageProps) {
                 Claim Free 24-Hr Website Audit
               </a>
             </div>
+
+            <dl className="pointer-events-auto mt-8 grid max-w-[540px] grid-cols-3 gap-3 border-t border-white/10 pt-5">
+              <div>
+                <dt className="text-[11.5px] text-[#94a3b8]">Starting Sprint</dt>
+                <dd className="mt-0.5 font-mono text-[14px] font-semibold text-white tabular-nums">
+                  From $149
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[11.5px] text-[#94a3b8]">Lighthouse Target</dt>
+                <dd className="mt-0.5 font-mono text-[14px] font-semibold text-white tabular-nums">
+                  95+ Score
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[11.5px] text-[#94a3b8]">Ownership</dt>
+                <dd className="mt-0.5 font-mono text-[14px] font-semibold text-white tabular-nums">
+                  100% IP &amp; Git
+                </dd>
+              </div>
+            </dl>
           </div>
 
           {/* Tech Stack Trust Bar anchored at bottom of 3D Hero Stage */}
@@ -326,7 +363,7 @@ export function HomePage({ onNavigate, onScrollToAudit }: HomePageProps) {
                     onMouseEnter={() => setActiveSprint(idx)}
                     onFocusCapture={() => setActiveSprint(idx)}
                     onClick={() => setActiveSprint(idx)}
-                    className={`flex flex-col justify-between rounded-[var(--radius-lg)] border bg-white p-6 transition-all duration-150 ${
+                    className={`flex flex-col justify-between rounded-[var(--radius-lg)] border bg-white p-6 transition-[color,background-color,border-color,box-shadow] duration-150 ${
                       isActive
                         ? 'border-[var(--color-brand-cobalt)] shadow-[0_8px_28px_rgba(37,99,235,0.1)]'
                         : 'border-[var(--color-border-hairline)] shadow-[var(--shadow-card)] hover:border-[var(--color-brand-cobalt)]'
@@ -386,6 +423,9 @@ export function HomePage({ onNavigate, onScrollToAudit }: HomePageProps) {
           </div>
         </div>
       </section>
+
+      {/* ACT 2.5: EUROPEAN MARKET COVERAGE & OUTCOME PROOF GRID */}
+      <ProofGridSection onNavigate={onNavigate} />
 
       {/* ACT 3: REMOTE VALUE COMPARISON TABLE */}
       <section className="border-t border-[var(--color-border-hairline)] bg-white py-16 lg:py-24">
@@ -535,6 +575,66 @@ export function HomePage({ onNavigate, onScrollToAudit }: HomePageProps) {
               );
             })}
           </ol>
+        </div>
+      </section>
+
+      {/* ACT 5: FREE E-COMMERCE RESOURCE VAULT SPOTLIGHT */}
+      <section className="border-t border-[var(--color-border-hairline)] bg-white py-16 lg:py-20">
+        <div className="container-shell">
+          <div className="overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-hairline)] bg-[var(--color-canvas)]">
+            <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+              <div className="p-6 sm:p-10 lg:col-span-7">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="rounded-full bg-[var(--color-brand-cobalt)] px-3 py-1 font-mono text-[11.5px] font-semibold text-white">
+                    Free Resource Vault
+                  </span>
+                  <span className="font-mono text-[12px] text-[var(--color-ink-muted)] line-through tabular-nums">
+                    {FREE_RESOURCES[0].valueAnchor}
+                  </span>
+                  <span className="rounded-[var(--radius-sm)] bg-[var(--color-semantic-success-bg)] px-2.5 py-0.5 font-mono text-[12px] font-bold text-[var(--color-semantic-success)] tabular-nums">
+                    {FREE_RESOURCES[0].priceLabel}
+                  </span>
+                </div>
+
+                <h2 className="mt-4 font-[var(--font-display)] text-[clamp(1.6rem,2.6vw,2.15rem)] font-bold leading-[1.18] text-[var(--color-brand-navy)]">
+                  {FREE_RESOURCES[0].title}
+                </h2>
+
+                <p className="mt-3 text-[15px] leading-[1.6] text-[var(--color-ink-secondary)]">
+                  {FREE_RESOURCES[0].hookHeadline}
+                </p>
+
+                <div className="mt-6 flex flex-wrap items-center gap-3.5">
+                  <a
+                    href={FREE_RESOURCES[0].downloadUrl}
+                    download={FREE_RESOURCES[0].downloadFilename}
+                    className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[var(--radius-md)] bg-[var(--color-brand-cobalt)] px-5 py-2.5 text-[14px] font-semibold text-white transition-colors duration-150 hover:bg-[var(--color-brand-hover)]"
+                  >
+                    <Download className="h-4 w-4" aria-hidden="true" />
+                    <span>Download Free PDF (12 Pages)</span>
+                  </a>
+
+                  <a
+                    href="/resources/"
+                    onClick={(e) => handleLink(e, '/resources/')}
+                    className="inline-flex min-h-[46px] items-center justify-center gap-1.5 rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-white px-5 py-2.5 text-[14px] font-semibold text-[var(--color-brand-navy)] transition-colors duration-150 hover:border-[var(--color-brand-cobalt)] hover:text-[var(--color-brand-cobalt)]"
+                  >
+                    <span>Browse All Free Resources</span>
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+
+              <div className="h-full border-t border-[var(--color-border-hairline)] bg-[#05092b] lg:col-span-5 lg:border-l lg:border-t-0">
+                <img
+                  src={FREE_RESOURCES[0].coverImage}
+                  alt={`${FREE_RESOURCES[0].title} — Free PDF Playbook`}
+                  className="h-full max-h-[340px] w-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </>

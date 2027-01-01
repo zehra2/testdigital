@@ -239,6 +239,8 @@ export const TRUST_BADGES: TrustGuarantee[] = [
 export const TOP_NAV_LINKS = [
   { label: 'Pricing', href: '/pricing/' },
   { label: 'Process & Trust', href: '/process/' },
+  { label: 'Free Resources', href: '/resources/' },
+  { label: 'Blog', href: '/blog/' },
 ] as const;
 
 export function normalizePath(pathname: string): string {

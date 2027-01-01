@@ -566,6 +566,220 @@ export function BlogArticlePage({
               </div>
             </>
           )}
+
+          {article.slug === '90-plus-powerful-hashtag-sets-instagram-growth' && (
+            <>
+              <p>
+                Most creators and e-commerce brands copy the same 10 mega-hashtags—like{' '}
+                <code className="font-mono text-[14px] text-[var(--color-brand-navy)]">#fitness</code>{' '}
+                or{' '}
+                <code className="font-mono text-[14px] text-[var(--color-brand-navy)]">#motivation</code>
+                —onto every post and wonder why their reach flatlines after 20 minutes.
+              </p>
+              <p>
+                When a tag has 50M+ posts, your content is buried in seconds. Based on our
+                organic growth research across Fitness, Yoga/Meditation, and Mindset pages,
+                pairing <strong className="font-semibold text-[var(--color-brand-navy)]">90 rotating niche hashtag sets</strong>{' '}
+                with Instagram’s 100K–1M volume sweet spot keeps your posts ranking in
+                topic feeds for days instead of minutes.
+              </p>
+
+              <h2 className="pt-3 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                5Digital Research: The 3-Tier Hashtag Formula
+              </h2>
+              <ul className="list-disc space-y-2.5 pl-5">
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">3–5 Broad Discovery Tags (1M+ posts):</strong>{' '}
+                  Signals your top-level category (e.g., <code className="font-mono text-[13px]">#fitnessmotivation</code>, <code className="font-mono text-[13px]">#yogainspiration</code>).
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">10–12 Sweet-Spot Tags (100K–1M posts):</strong>{' '}
+                  High enough search volume to bring daily eyeballs, low enough competition that strong engagement holds top slots.
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">5–8 Micro-Community Tags (10K–100K posts):</strong>{' '}
+                  Laser-targeted intent (e.g., <code className="font-mono text-[13px]">#calisthenics</code>, <code className="font-mono text-[13px]">#guidedmeditation</code>, <code className="font-mono text-[13px]">#entrepreneurmindset</code>).
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Rotate Every 3–4 Posts:</strong>{' '}
+                  Never paste the exact same block twice in a row—rotating across 90 curated sets prevents repetitive-tag throttling.
+                </li>
+              </ul>
+
+              <h2 className="pt-3 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                Sample Copy-Paste Hashtag Sets (From the 90+ Vault)
+              </h2>
+              <div className="space-y-4">
+                <div className="rounded-[var(--radius-md)] border border-[var(--color-border-hairline)] bg-[var(--color-canvas)] p-4">
+                  <p className="font-mono text-[12px] font-semibold text-[var(--color-brand-cobalt)]">
+                    Fitness &amp; Gym (Sample Set)
+                  </p>
+                  <p className="mt-1.5 font-mono text-[13px] leading-[1.6] text-[var(--color-brand-navy)]">
+                    #fitness #fitnessmotivation #fitnessjourney #gymlife #gymworkout #strength #shredded #fitfam #bodybuilding #fitnesstips #calisthenics #coreworkout #fitspo #training #getstrong
+                  </p>
+                </div>
+                <div className="rounded-[var(--radius-md)] border border-[var(--color-border-hairline)] bg-[var(--color-canvas)] p-4">
+                  <p className="font-mono text-[12px] font-semibold text-[var(--color-brand-cobalt)]">
+                    Meditation &amp; Yoga (Sample Set)
+                  </p>
+                  <p className="mt-1.5 font-mono text-[13px] leading-[1.6] text-[var(--color-brand-navy)]">
+                    #yoga #yogainspiration #meditation #mindfulness #yogapractice #yogaeveryday #yogacommunity #innerpeace #breathwork #selfcare #healing #wellness #calm #gratitude #asana
+                  </p>
+                </div>
+                <div className="rounded-[var(--radius-md)] border border-[var(--color-border-hairline)] bg-[var(--color-canvas)] p-4">
+                  <p className="font-mono text-[12px] font-semibold text-[var(--color-brand-cobalt)]">
+                    Mindset &amp; Entrepreneurs (Sample Set)
+                  </p>
+                  <p className="mt-1.5 font-mono text-[13px] leading-[1.6] text-[var(--color-brand-navy)]">
+                    #growthmindset #entrepreneurmindset #businessmindset #startup #successtips #mindsetmatters #buildinpublic #leadership #productivity #founderlife #dailyquotes #focus
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-8 rounded-[var(--radius-lg)] border border-[var(--color-brand-cobalt)]/30 bg-[var(--color-brand-subtle)]/50 p-6">
+                <p className="font-[var(--font-display)] text-[17px] font-bold text-[var(--color-brand-navy)]">
+                  Download All 90+ Powerful Hashtag Sets (Free PDF)
+                </p>
+                <p className="mt-1.5 text-[14.5px] text-[var(--color-ink-secondary)]">
+                  Get all 31 Fitness sets, 27 Meditation &amp; Yoga sets, and 32 Mindset sets plus our posting-time checklist in one free PDF—or browse 62+ free playbooks in our{' '}
+                  <a
+                    href="/resources/"
+                    onClick={(e) => handleLink(e, '/resources/')}
+                    className="font-semibold text-[var(--color-brand-cobalt)] underline underline-offset-2"
+                  >
+                    Free Resource Vault
+                  </a>
+                  .
+                </p>
+                <div className="mt-4">
+                  <a
+                    href="/downloads/90-plus-powerful-hashtag-sets-instagram-growth.pdf"
+                    download="90-Plus-Powerful-Hashtag-Sets-Instagram-Growth.pdf"
+                    className="inline-flex min-h-[42px] items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-cobalt)] px-5 py-2 text-[14px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)]"
+                  >
+                    Download 90+ Hashtag Sets PDF ($0)
+                  </a>
+                </div>
+              </div>
+            </>
+          )}
+
+          {article.slug === 'how-to-get-100-followers-a-day-on-instagram' && (
+            <>
+              <p>
+                Growing an Instagram account organically to 100+ new targeted followers a day
+                is rarely about posting more often—it is about{' '}
+                <strong className="font-semibold text-[var(--color-brand-navy)]">
+                  what your feed makes people feel in the first 2 seconds
+                </strong>
+                .
+              </p>
+
+              <h2 className="pt-3 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                The 4 Pillars of Daily Organic Growth
+              </h2>
+              <ol className="list-decimal space-y-2.5 pl-5">
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Sell the Transformation, Not Just the SKU:</strong>{' '}
+                  Visual platforms reward aspirational storytelling. Show the outcome, lifestyle, or workflow win before pitching features.
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Maximize Vertical Feed Real Estate:</strong>{' '}
+                  Post in 4:5 portrait or 9:16 Reels format so your post occupies the full mobile viewport and earns longer dwell time.
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Hit Peak Timing &amp; Cadence:</strong>{' '}
+                  Publish 1–3x/day between 10:00 AM–3:00 PM local time or 6:00 PM GMT for international EU/UK/US audiences.
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Run a Daily 20-Account Engagement Loop:</strong>{' '}
+                  Leave thoughtful comments on 20 relevant niche accounts daily, use Stories/Live notifications, and collaborate on creator swaps.
+                </li>
+              </ol>
+
+              <div className="mt-8 rounded-[var(--radius-lg)] border border-[var(--color-border-hairline)] bg-[var(--color-canvas)] p-6">
+                <p className="font-[var(--font-display)] text-[17px] font-bold text-[var(--color-brand-navy)]">
+                  Get the Full 12-Page Instagram Growth Playbook (Free PDF)
+                </p>
+                <p className="mt-1.5 text-[14.5px]">
+                  Includes visual editing workflows, 45+ profitable niches, and our hashtag sweet-spot checklist.
+                </p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <a
+                    href="/downloads/how-to-get-100-followers-a-day-on-instagram.pdf"
+                    download="How-To-Get-100-Followers-a-Day-On-Instagram.pdf"
+                    className="inline-flex min-h-[42px] items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-cobalt)] px-5 py-2 text-[14px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)]"
+                  >
+                    Download Free 12-Page PDF
+                  </a>
+                  <a
+                    href="/resources/"
+                    onClick={(e) => handleLink(e, '/resources/')}
+                    className="inline-flex min-h-[42px] items-center justify-center rounded-[var(--radius-md)] border border-[var(--color-border-strong)] bg-white px-5 py-2 text-[14px] font-semibold text-[var(--color-brand-navy)] hover:border-[var(--color-brand-cobalt)]"
+                  >
+                    Browse All 62+ Free Resources
+                  </a>
+                </div>
+              </div>
+            </>
+          )}
+
+          {article.slug === 'free-ai-prompts-copywriting-ecommerce-n8n' && (
+            <>
+              <p>
+                Generic one-line prompts produce generic, robotic copy. Whether you are
+                writing a Shopify product page, a Meta ad hook, or an n8n lead-routing
+                classifier, structure is what separates usable output from fluff.
+              </p>
+
+              <h2 className="pt-3 font-[var(--font-display)] text-[24px] font-bold text-[var(--color-brand-navy)]">
+                Why Structured Prompts (CRAFT + Conversion Angles) Win
+              </h2>
+              <p>
+                Every prompt pack in our{' '}
+                <a
+                  href="/resources/"
+                  onClick={(e) => handleLink(e, '/resources/')}
+                  className="font-semibold text-[var(--color-brand-cobalt)] underline underline-offset-2"
+                >
+                  5Digital Free Resource Vault
+                </a>{' '}
+                combines three proven disciplines:
+              </p>
+              <ul className="list-disc space-y-2.5 pl-5">
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Copywriting &amp; Viral Hooks:</strong>{' '}
+                  Outcome-driven hero headlines, abandoned cart flows, cold emails, and 3-second Reels hooks.
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">CRAFT Prompt Engineering:</strong>{' '}
+                  Explicit Context, Role, Action, Format, and Tone constraints for ChatGPT, Claude, Gemini, and n8n JSON nodes.
+                </li>
+                <li>
+                  <strong className="text-[var(--color-brand-navy)]">Visual, SEO &amp; GEO Recipes:</strong>{' '}
+                  Studio e-commerce photography prompts, JSON-LD schema audits, and AI answer-engine citation templates.
+                </li>
+              </ul>
+
+              <div className="mt-8 rounded-[var(--radius-lg)] border border-[var(--color-border-hairline)] bg-[var(--color-canvas)] p-6">
+                <p className="font-[var(--font-display)] text-[17px] font-bold text-[var(--color-brand-navy)]">
+                  Explore 62+ Free Downloadable PDF Prompt Packs
+                </p>
+                <p className="mt-1.5 text-[14.5px]">
+                  Filter by Copywriting, AI Prompts, Social Growth, E-Commerce, SEO, or Image Prompts—zero paywalls.
+                </p>
+                <div className="mt-4">
+                  <a
+                    href="/resources/"
+                    onClick={(e) => handleLink(e, '/resources/')}
+                    className="inline-flex min-h-[42px] items-center justify-center rounded-[var(--radius-md)] bg-[var(--color-brand-cobalt)] px-5 py-2 text-[14px] font-semibold text-white transition-colors hover:bg-[var(--color-brand-hover)]"
+                  >
+                    Open Free Resource Vault
+                  </a>
+                </div>
+              </div>
+            </>
+          )}
         </div>
 
         {/* Further Reading */}
